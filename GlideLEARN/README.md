@@ -5,7 +5,7 @@ screens — the sign-in/sign-up gate and the study planner — from one
 process, with real accounts, sessions, and saved study plans in
 SQLite. Nothing to `pip install`.
 
-## Requirements
+## Requirements bbb
 
 - Python **3.8+** (uses `hashlib.scrypt`, available in the standard
   library on any Python built with OpenSSL support — the default on
