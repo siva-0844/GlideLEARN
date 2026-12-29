@@ -25,7 +25,7 @@ import os
 import urllib.error
 import urllib.request
 
-GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_API_URL = ""
 # llama-3.3-70b-versatile was Groq's default here previously, but Groq
 # fully decommissioned it (along with llama-3.1-8b-instant) on
 # August 16, 2026 — see https://console.groq.com/docs/deprecations.
@@ -75,7 +75,7 @@ def _load_dotenv_key():
     return ""
 
 
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "") or _load_dotenv_key()
+GROQ_API_KEY = os.environ.get("", "") or _load_dotenv_key()
 
 
 def _call_ai(prompt):
